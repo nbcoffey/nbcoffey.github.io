@@ -32,7 +32,7 @@ Have fun exploring this site!
 - **[2026-09-08]**: I have begun another chapter with Princeton AOS, this time as a postdoc!
 
 - **[2026-07-30]**: Our preprint on ACC-subpolar gyre interactions has been [posted](https://essopenarchive.org/doi/full/10.22541/essoar.15006789/v1)!
-    - **[2026-12-09]**: [Published](https://doi.org/10.1029/2026JC024801) with [source code](https://doi.org/10.5281/zenodo.24329454) and [movies](https://doi.org/10.5281/zenodo.22048640)!
+    - **[2026-12-09]**: [Published](https://doi.org/10.1029/2026JC024801) with [code](https://doi.org/10.5281/zenodo.24329454) and [movies](https://doi.org/10.5281/zenodo.22048640)!
 
 - **[2026-04-22]**: I successfully defended my PhD! Happy Earth Day!
     - **[2026-07-13]**: My thesis is [available online](https://purl.stanford.edu/bg726cn0210)!
