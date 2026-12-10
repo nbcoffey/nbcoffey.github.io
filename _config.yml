@@ -14,7 +14,7 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 title: Niall B. Coffey
-email: nbcoffey@stanford.edu
+email: nbcoffey@princeton.edu
 description: >- # this means to ignore newlines until "baseurl:"
   Probably thinking about glaciers and the ocean.
 # twitter_username: username

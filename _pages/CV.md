@@ -29,7 +29,21 @@ I’m interested in understanding physical processes in polar regions with globa
 
 **2017--2021** B.A. in Physics (specialization Astrophysics) and Economics (specialization Data Science), University of Chicago
 
+### Employment
+**2026--Present** Postdoctoral Research Scholar in Princeton AOS/GFDL
+
 ### Publications (\*: co-first authors)
+#### Published
+<ul style="list-style: none; padding-left: 0; margin-left: 0;">
+  {% assign count = site.data.papers | size %}
+  {% for paper in site.data.papers %}
+    <li style="margin-bottom: 1.5em; text-indent: -2.5em; padding-left: 2.5em; list-style-type: none;">
+      <strong>[{{ count }}]</strong> {{ paper.authors }} {{ paper.year }}. {{ paper.title }} <em>{{ paper.journal }}</em>, {{ paper.pages }}. <a href="{{ paper.url }}">{{ paper.doi_label }}</a>
+    </li>
+    {% assign count = count | minus: 1 %}
+  {% endfor %}
+</ul>
+
 #### In review
 <ul style="list-style: none; padding-left: 0; margin-left: 0;">
   {% assign count = site.data.in_review | size %}
@@ -39,17 +53,6 @@ I’m interested in understanding physical processes in polar regions with globa
       {% if paper.url %}
         <a href="{{ paper.url }}">{{ paper.doi_label }}</a>
       {% endif %}
-    </li>
-    {% assign count = count | minus: 1 %}
-  {% endfor %}
-</ul>
-
-#### Published
-<ul style="list-style: none; padding-left: 0; margin-left: 0;">
-  {% assign count = site.data.papers | size %}
-  {% for paper in site.data.papers %}
-    <li style="margin-bottom: 1.5em; text-indent: -2.5em; padding-left: 2.5em; list-style-type: none;">
-      <strong>[{{ count }}]</strong> {{ paper.authors }} {{ paper.year }}. {{ paper.title }} <em>{{ paper.journal }}</em>, {{ paper.pages }}. <a href="{{ paper.url }}">{{ paper.doi_label }}</a>
     </li>
     {% assign count = count | minus: 1 %}
   {% endfor %}

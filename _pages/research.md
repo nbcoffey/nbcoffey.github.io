@@ -43,7 +43,7 @@ I investigate how the ocean responds to changes in wind stress in an idealized s
 - Remote versus local wind forcing effects -->
 
 **Related Works:**
-- **Coffey, N. B.**, Wilson, E. A., Prend, C. J. (2026). Wind-driven Antarctic Circumpolar Current-subpolar gyre interactions and their impact on poleward heat transport pathways. *In review*. [Link](https://doi.org/10.22541/essoar.15006789/v1).
+- **Coffey, N. B.**, Wilson, E. A., Prend, C. J. (2026). Wind-driven Antarctic Circumpolar Current-subpolar gyre interactions and their impact on poleward heat transport pathways. *JGR: Oceans*. [Link](https://doi.org/10.1029/2026JC024801).
 - [Not my work, but highly relevant!](https://doi.org/10.1038/s43247-024-01207-y)
 
 ---
